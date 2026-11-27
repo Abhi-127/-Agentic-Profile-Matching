@@ -1,0 +1,448 @@
+{
+  "screening_round": 3,
+  "job_analysis": {
+    "must_have": [],
+    "nice_to_have": [],
+    "required_experience_years": null,
+    "job_type": "general",
+    "mandatory_requirement_groups": [],
+    "summary": "Must-have: None detected. Nice-to-have: None detected. Experience: Not specified years."
+  },
+  "total_shortlisted": 10,
+  "candidates": [
+    {
+      "candidate_name": "Sameer Ali",
+      "resume_path": "resumes/resume_019.pdf",
+      "match_score": 22.25,
+      "mandatory_passed": true,
+      "strengths": [
+        "Passes mandatory requirements"
+      ],
+      "gaps": [],
+      "improvement_suggestions": [],
+      "recommendation": "No-hire for current requirements",
+      "reasoning": "Semantic score: 20.42%. Keyword score: 0.00%. Experience score: 100.00%. Matched skills: None. Mandatory check: Passed all mandatory requirements. | Refined-check passed=True."
+    },
+    {
+      "candidate_name": "Ishita Rao",
+      "resume_path": "resumes/resume_004.pdf",
+      "match_score": 20.37,
+      "mandatory_passed": true,
+      "strengths": [
+        "Passes mandatory requirements"
+      ],
+      "gaps": [],
+      "improvement_suggestions": [],
+      "recommendation": "No-hire for current requirements",
+      "reasoning": "Semantic score: 17.28%. Keyword score: 0.00%. Experience score: 100.00%. Matched skills: None. Mandatory check: Passed all mandatory requirements. | Refined-check passed=True."
+    },
+    {
+      "candidate_name": "Esha Roy",
+      "resume_path": "resumes/resume_027.pdf",
+      "match_score": 20.19,
+      "mandatory_passed": true,
+      "strengths": [
+        "Passes mandatory requirements"
+      ],
+      "gaps": [],
+      "improvement_suggestions": [],
+      "recommendation": "No-hire for current requirements",
+      "reasoning": "Semantic score: 16.98%. Keyword score: 0.00%. Experience score: 100.00%. Matched skills: None. Mandatory check: Passed all mandatory requirements. | Refined-check passed=True."
+    },
+    {
+      "candidate_name": "Vivaan Patel",
+      "resume_path": "resumes/resume_009.pdf",
+      "match_score": 19.91,
+      "mandatory_passed": true,
+      "strengths": [
+        "Passes mandatory requirements"
+      ],
+      "gaps": [],
+      "improvement_suggestions": [],
+      "recommendation": "No-hire for current requirements",
+      "reasoning": "Semantic score: 16.51%. Keyword score: 0.00%. Experience score: 100.00%. Matched skills: None. Mandatory check: Passed all mandatory requirements. | Refined-check passed=True."
+    },
+    {
+      "candidate_name": "Diya Sharma",
+      "resume_path": "resumes/resume_002.pdf",
+      "match_score": 19.88,
+      "mandatory_passed": true,
+      "strengths": [
+        "Passes mandatory requirements"
+      ],
+      "gaps": [],
+      "improvement_suggestions": [],
+      "recommendation": "No-hire for current requirements",
+      "reasoning": "Semantic score: 16.47%. Keyword score: 0.00%. Experience score: 100.00%. Matched skills: None. Mandatory check: Passed all mandatory requirements. | Refined-check passed=True."
+    },
+    {
+      "candidate_name": "Aditya Verma",
+      "resume_path": "resumes/resume_007.pdf",
+      "match_score": 19.86,
+      "mandatory_passed": true,
+      "strengths": [
+        "Passes mandatory requirements"
+      ],
+      "gaps": [],
+      "improvement_suggestions": [],
+      "recommendation": "No-hire for current requirements",
+      "reasoning": "Semantic score: 16.44%. Keyword score: 0.00%. Experience score: 100.00%. Matched skills: None. Mandatory check: Passed all mandatory requirements. | Refined-check passed=True."
+    },
+    {
+      "candidate_name": "Zoya Mirza",
+      "resume_path": "resumes/resume_025.pdf",
+      "match_score": 19.73,
+      "mandatory_passed": true,
+      "strengths": [
+        "Passes mandatory requirements"
+      ],
+      "gaps": [],
+      "improvement_suggestions": [],
+      "recommendation": "No-hire for current requirements",
+      "reasoning": "Semantic score: 16.21%. Keyword score: 0.00%. Experience score: 100.00%. Matched skills: None. Mandatory check: Passed all mandatory requirements. | Refined-check passed=True."
+    },
+    {
+      "candidate_name": "Nisha Kulkarni",
+      "resume_path": "resumes/resume_016.pdf",
+      "match_score": 19.49,
+      "mandatory_passed": true,
+      "strengths": [
+        "Passes mandatory requirements"
+      ],
+      "gaps": [],
+      "improvement_suggestions": [],
+      "recommendation": "No-hire for current requirements",
+      "reasoning": "Semantic score: 15.81%. Keyword score: 0.00%. Experience score: 100.00%. Matched skills: None. Mandatory check: Passed all mandatory requirements. | Refined-check passed=True."
+    },
+    {
+      "candidate_name": "Yash Sethi",
+      "resume_path": "resumes/resume_028.pdf",
+      "match_score": 19.48,
+      "mandatory_passed": true,
+      "strengths": [
+        "Passes mandatory requirements"
+      ],
+      "gaps": [],
+      "improvement_suggestions": [],
+      "recommendation": "No-hire for current requirements",
+      "reasoning": "Semantic score: 15.80%. Keyword score: 0.00%. Experience score: 100.00%. Matched skills: None. Mandatory check: Passed all mandatory requirements. | Refined-check passed=True."
+    },
+    {
+      "candidate_name": "Neil Thomas",
+      "resume_path": "resumes/resume_011.pdf",
+      "match_score": 19.31,
+      "mandatory_passed": true,
+      "strengths": [
+        "Passes mandatory requirements"
+      ],
+      "gaps": [],
+      "improvement_suggestions": [],
+      "recommendation": "No-hire for current requirements",
+      "reasoning": "Semantic score: 15.52%. Keyword score: 0.00%. Experience score: 100.00%. Matched skills: None. Mandatory check: Passed all mandatory requirements. | Refined-check passed=True."
+    }
+  ],
+  "deep_analysis_top_10": [
+    {
+      "candidate_name": "Sameer Ali",
+      "resume_path": "resumes/resume_019.pdf",
+      "match_score": 22.25,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Sameer Ali?",
+        "Your resume indicates about 4.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Ishita Rao",
+      "resume_path": "resumes/resume_004.pdf",
+      "match_score": 20.37,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Ishita Rao?",
+        "Your resume indicates about 4.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Esha Roy",
+      "resume_path": "resumes/resume_027.pdf",
+      "match_score": 20.19,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Esha Roy?",
+        "Your resume indicates about 5.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Vivaan Patel",
+      "resume_path": "resumes/resume_009.pdf",
+      "match_score": 19.91,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Vivaan Patel?",
+        "Your resume indicates about 2.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Diya Sharma",
+      "resume_path": "resumes/resume_002.pdf",
+      "match_score": 19.88,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Diya Sharma?",
+        "Your resume indicates about 5.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Aditya Verma",
+      "resume_path": "resumes/resume_007.pdf",
+      "match_score": 19.86,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Aditya Verma?",
+        "Your resume indicates about 4.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Zoya Mirza",
+      "resume_path": "resumes/resume_025.pdf",
+      "match_score": 19.73,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Zoya Mirza?",
+        "Your resume indicates about 3.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Nisha Kulkarni",
+      "resume_path": "resumes/resume_016.pdf",
+      "match_score": 19.49,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Nisha Kulkarni?",
+        "Your resume indicates about 6.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Yash Sethi",
+      "resume_path": "resumes/resume_028.pdf",
+      "match_score": 19.48,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Yash Sethi?",
+        "Your resume indicates about 6.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Neil Thomas",
+      "resume_path": "resumes/resume_011.pdf",
+      "match_score": 19.31,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Neil Thomas?",
+        "Your resume indicates about 8.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    }
+  ],
+  "final_recommendations": [
+    {
+      "candidate_name": "Sameer Ali",
+      "resume_path": "resumes/resume_019.pdf",
+      "match_score": 22.25,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Sameer Ali?",
+        "Your resume indicates about 4.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Ishita Rao",
+      "resume_path": "resumes/resume_004.pdf",
+      "match_score": 20.37,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Ishita Rao?",
+        "Your resume indicates about 4.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Esha Roy",
+      "resume_path": "resumes/resume_027.pdf",
+      "match_score": 20.19,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Esha Roy?",
+        "Your resume indicates about 5.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Vivaan Patel",
+      "resume_path": "resumes/resume_009.pdf",
+      "match_score": 19.91,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Vivaan Patel?",
+        "Your resume indicates about 2.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Diya Sharma",
+      "resume_path": "resumes/resume_002.pdf",
+      "match_score": 19.88,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Diya Sharma?",
+        "Your resume indicates about 5.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Aditya Verma",
+      "resume_path": "resumes/resume_007.pdf",
+      "match_score": 19.86,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Aditya Verma?",
+        "Your resume indicates about 4.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Zoya Mirza",
+      "resume_path": "resumes/resume_025.pdf",
+      "match_score": 19.73,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Zoya Mirza?",
+        "Your resume indicates about 3.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Nisha Kulkarni",
+      "resume_path": "resumes/resume_016.pdf",
+      "match_score": 19.49,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Nisha Kulkarni?",
+        "Your resume indicates about 6.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Yash Sethi",
+      "resume_path": "resumes/resume_028.pdf",
+      "match_score": 19.48,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Yash Sethi?",
+        "Your resume indicates about 6.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    },
+    {
+      "candidate_name": "Neil Thomas",
+      "resume_path": "resumes/resume_011.pdf",
+      "match_score": 19.31,
+      "decision": "no-hire",
+      "rationale": "Gaps in mandatory requirements or insufficient overall fit for current criteria.",
+      "strengths": [],
+      "gaps": [],
+      "interview_questions": [
+        "Can you walk me through your most relevant experience for this role, Neil Thomas?",
+        "Your resume indicates about 8.0 years of experience. What are the most impactful responsibilities you handled recently?",
+        "Describe a challenging situation you faced in a similar role and how you resolved it.",
+        "Do you have any questions about the team, expectations, or success metrics for this position?"
+      ]
+    }
+  ]
+}
